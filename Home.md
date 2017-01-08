@@ -2,9 +2,14 @@
 WWAWing Extended Edition とはヒラリラー（@hirarira617）によって変数を中心に拡張したバージョンです．  
 WWAWing　W3.15をベースとしてますが，本家との互換性は保証できません．  
 
+* [サンプル](https://info.wwawing.com/hirarira/HW3.16.3/hira_test.html)
+
 ## menu
 
 * [実装済マクロ](実装済マクロ)
 * [実装予定マクロ](実装予定マクロ)
 * [実装予定事項](実装予定事項)
 * [WWAを超越した何か](WWAを超越した何か)
+
+## その他
+コードはまだ上げてないんだ。すまない
