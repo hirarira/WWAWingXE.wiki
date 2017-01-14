@@ -4,6 +4,8 @@ WWAWing　W3.15をベースとしてますが，本家との互換性は保証�
 
 * [サンプル](https://info.wwawing.com/hirarira/WWAWingXE/)
 
+* DLは[こちら](https://info.wwawing.com/hirarira/WWAWingXE/HW3.16.6g.zip)
+
 ## menu
 
 * [実装済マクロ](実装済マクロ)
