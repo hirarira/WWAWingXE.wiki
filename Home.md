@@ -1,6 +1,7 @@
 # WWAWing XE
 WWAWing Extended Edition とはヒラリラー（@hirarira617）によって変数を中心に拡張したバージョンです．  
 WWAWing　W3.15をベースとしてますが，本家との互換性は保証できません．  
+最新バージョン：**HW3.17.6**
 
 * [サンプル](https://info.wwawing.com/hirarira/WWAWingXE/)
 
