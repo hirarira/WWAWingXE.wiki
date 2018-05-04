@@ -5,7 +5,7 @@ WWAWing　W3.15をベースとしてますが，本家との互換性は保証�
 
 * [ZIPダウンロード](https://github.com/hirarira/WWAWingXE/archive/develop.zip)
 
-* [サンプル](http:/tau.hirariranet:8888/NAS/WWAWingXE/)
+* [サンプル](http:/tau.hirarira.net:8888/NAS/WWAWingXE/)
 
 ## menu
 
