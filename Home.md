@@ -3,7 +3,7 @@ WWAWing Extended Edition とはヒラリラーによって変数を中心に拡�
 WWAWing　W3.15をベースとしてますが，本家との互換性は保証できません．  
 最新バージョン：**HW3.19.0**
 
-* [ZIPダウンロード](https://github.com/hirarira/WWAWingXE/archive/develop.zip)
+* [サンプルZIPダウンロード](hirarira.net/WWAJS/WWAWingXE_sample/WWAWingXE-HW3.19.0-sample.zip)
 
 * [サンプル](http://www.hirarira.net/WWAJS/WWAWingXE_sample/)
 
